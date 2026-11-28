@@ -59,6 +59,7 @@ export default function App() {
     <div className="page">
       <h1>ReconLite</h1>
       <p className="sub">Bank-to-ledger reconciliation</p>
+      <p>Use sample or synthetic transactions. Anyone with access can view or reset this data.</p>
 
       <div className="bar">
         <button onClick={() => addTransactions(sampleData)}>Load sample data</button>
