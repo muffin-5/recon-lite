@@ -3,11 +3,14 @@
 ReconLite imports bank and ledger transactions, matches them by amount, date
 and reference, and displays the results in a sortable, filterable grid.
 
+[Live demo](https://muffin-5-recon-lite.vercel.app) ·
+[Swagger API docs](https://muffin-5-recon-lite-api.onrender.com/docs)
+
 ## Try the sample workflow
 
 1. Select **Load sample data**, or download and import `sample.csv`.
-2. Select **Reconcile**. The built-in sample produces four matched pairs and
-   leaves four transactions unmatched.
+2. Select **Reconcile**. Starting with an empty grid, the built-in sample
+   produces four matched pairs and leaves four transactions unmatched.
 3. Filter the **Status** column to review the unmatched transactions.
 
 For each unmatched bank transaction, the matcher looks for an unused ledger
@@ -69,8 +72,10 @@ synthetic data in any public instance.
    and the start command to `npm run migrate:prod && npm start`. Set
    `NODE_VERSION=24`, `DATABASE_URL`, `PGSSL=true` and the health check path to
    `/health/db`.
-3. In Vercel, import the repository as a Vite project with `client` as its root
-   directory and select Node.js 24. Set `VITE_API_URL` to the Render service URL.
+3. In Vercel, configure a Vite project with `client` as its root directory and
+   select Node.js 24. Set the production variable `VITE_API_URL` to the Render
+   service URL. The live frontend was deployed with the Vercel CLI from the
+   repository root.
 4. Set Render's `CLIENT_ORIGIN` to the exact Vercel production origin, without
    a trailing slash, and redeploy the API. Verify `/health/db` and `/docs` on
    the API, then try the sample workflow in the deployed app.
