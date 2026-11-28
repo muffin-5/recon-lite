@@ -9,9 +9,9 @@ and reference, and displays the results in a sortable, filterable grid.
 ## Try the sample workflow
 
 1. Select **Load sample data**, or download and import `sample.csv`.
-2. Select **Reconcile**. Starting with an empty grid, the built-in sample
+2. Select **Run reconciliation**. Starting with an empty grid, the built-in sample
    produces four matched pairs and leaves four transactions unmatched.
-3. Filter the **Status** column to review the unmatched transactions.
+3. Select **Unmatched** above the table to review transactions that still need a match.
 
 For each unmatched bank transaction, the matcher looks for an unused ledger
 transaction with the same amount in integer cents and a date within three

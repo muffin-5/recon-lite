@@ -1,5 +1,7 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
+export const apiBaseUrl = import.meta.env.VITE_API_URL ?? "http://localhost:3000";
+
 export interface Txn {
   id: number;
   source: "bank" | "ledger";
@@ -22,7 +24,7 @@ export interface ReconcileResult {
 export const api = createApi({
   reducerPath: "api",
   baseQuery: fetchBaseQuery({
-    baseUrl: import.meta.env.VITE_API_URL ?? "http://localhost:3000",
+    baseUrl: apiBaseUrl,
   }),
   tagTypes: ["Txn"],
   endpoints: (build) => ({
