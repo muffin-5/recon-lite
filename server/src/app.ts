@@ -1,6 +1,8 @@
 import express, { NextFunction, Request, Response } from "express";
 import cors from "cors";
+import swaggerUi from "swagger-ui-express";
 import { pool } from "./db";
+import { openapiSpec } from "./openapi";
 import { transactionsRouter } from "./routes/transactions";
 import { reconcileRouter } from "./routes/reconcile";
 
@@ -17,6 +19,11 @@ app.get("/health/db", async (_req, res) => {
   const result = await pool.query("SELECT now() AS now");
   res.json({ status: "ok", dbTime: result.rows[0].now });
 });
+
+app.get("/openapi.json", (_req, res) => {
+  res.json(openapiSpec);
+});
+app.use("/docs", swaggerUi.serve, swaggerUi.setup(openapiSpec));
 
 app.use("/transactions", transactionsRouter);
 app.use("/reconcile", reconcileRouter);
