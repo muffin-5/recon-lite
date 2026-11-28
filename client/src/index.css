@@ -1,0 +1,24 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1a2233;
+  background: #f4f6fa;
+}
+body { margin: 0; }
+.page { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 4px; }
+.sub { margin: 0 0 20px; color: #5a6479; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; align-items: center; }
+button, .btn {
+  font: inherit; padding: 8px 14px; border-radius: 6px; cursor: pointer;
+  border: 1px solid #c5ccdb; background: #fff; color: inherit;
+}
+button.primary { background: #2b45d4; border-color: #2b45d4; color: #fff; }
+button:disabled { opacity: 0.5; cursor: default; }
+.stats { display: flex; gap: 16px; margin-bottom: 16px; flex-wrap: wrap; }
+.stat { background: #fff; border: 1px solid #dde2ee; border-radius: 8px; padding: 10px 16px; }
+.stat b { display: block; font-size: 1.4rem; }
+.msg { color: #2b45d4; margin-left: 8px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6e9f2; }
+.matched { color: #0a7a46; font-weight: 600; }
+.unmatched { color: #b42318; font-weight: 600; }
