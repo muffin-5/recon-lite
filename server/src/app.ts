@@ -2,6 +2,7 @@ import express, { NextFunction, Request, Response } from "express";
 import cors from "cors";
 import { pool } from "./db";
 import { transactionsRouter } from "./routes/transactions";
+import { reconcileRouter } from "./routes/reconcile";
 
 export const app = express();
 
@@ -18,6 +19,7 @@ app.get("/health/db", async (_req, res) => {
 });
 
 app.use("/transactions", transactionsRouter);
+app.use("/reconcile", reconcileRouter);
 
 // Keep this last: turns thrown errors into a JSON 500.
 app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
