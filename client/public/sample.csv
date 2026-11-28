@@ -1,0 +1,6 @@
+source,reference,amount,date,description
+bank,INV-2001,5200,2026-02-02,Wayne Enterprises
+bank,INV-2002,310.75,2026-02-03,Oscorp
+ledger,INV-2001,5200,2026-02-02,Wayne Enterprises
+ledger,INV-2002,310.75,2026-02-04,Oscorp
+ledger,INV-2003,999,2026-02-05,Cyberdyne
